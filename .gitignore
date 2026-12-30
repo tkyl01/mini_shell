@@ -1,0 +1,67 @@
+# ============================================================
+# mini_shell 工程忽略规则
+# ============================================================
+
+# ---------- 构建输出产物 ----------
+build/
+bin/
+obj/
+out/
+Debug/
+Release/
+*.o
+*.obj
+*.a
+*.lib
+*.elf
+*.axf
+*.hex
+*.bin
+*.srec
+*.s19
+*.lst
+*.map
+*.sym
+*.d
+*.dep
+*.lnp
+*.crf
+
+# ---------- IDE 工作区文件 ----------
+# Keil MDK
+*.uvguix.*
+*.uvoptx
+*.bak
+*.tmp
+
+# IAR EWARM
+settings/
+*.ewt
+*.ewp.bak
+
+# STM32CubeIDE / Eclipse
+.cproject
+.project
+.settings/
+.metadata/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (CLion 等)
+.idea/
+*.iml
+cmake-build-*/
+
+# ---------- 工具缓存 / 辅助文件 ----------
+.cache/
+compile_commands.json
+
+# ---------- 操作系统 / 编辑器临时文件 ----------
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+*.log
